@@ -1,7 +1,3 @@
-*Wichteln-as-a-Service* is a developer-focused [Secret Santa](https://en.wikipedia.org/wiki/Secret_Santa) implementation. The term "wichteln" is the german verb for the game known as Secret Santa in english-speaking countries.
-
-## Story
-
 I like Secret Santa or as we say in Germany to wichtel ;). Like years before I am part of one or more groups. Like this year (2016) we do it for christmas. The problem was, we are all scattered around Germany. So we needed a third instance to trust on so there is no person who knows the outcome.
 
 Gladly, there exits a website called [Wichtel-O-Mat](https://www.wichtel-o-mat.de). This services allows you to enter eMail addresses and the service will send out mails with all needed information about the person you may get a present for.
