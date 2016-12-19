@@ -1,1 +1,1 @@
-[Introduction](https://github.com/obstschale/wichteln-as-a-service/wiki/Introduction)
+[Story](https://github.com/obstschale/wichteln-as-a-service/wiki/Story)
